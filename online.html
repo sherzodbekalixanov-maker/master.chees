@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MASTER.CHESS Online</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>♞ MASTER.CHESS</h1><a href="index.html" style="color:#d4af37">← Bot</a></header><main>
+<p id="err"></p>
+<div id="auth"><input id="email" type="email" placeholder="Email"> <input id="pass" type="password" placeholder="Parol / Пароль (6+)"><p><input id="nick" placeholder="Nik (3–20)"> <select id="level"><option value="0">0 (100)</option><option value="1">300</option><option value="2">500</option><option value="3">900</option></select></p><button id="in">Kirish / Войти</button> <button id="up">Ro‘yxatdan o‘tish / Регистрация</button></div>
+<div id="app" hidden><h2 id="me"></h2><button id="out">Chiqish / Выход</button>
+<div class="game"><div id="board"></div><aside><p id="status"></p><button id="resign">Taslim / Сдаться</button><h3>O‘yinlar / Партии</h3><div id="games"></div></aside></div>
+<h3>Do‘stlar / Друзья</h3><input id="find" placeholder="Nik"> <button id="add">Taklif / Пригласить</button><div id="friends"></div>
+<div id="chat" hidden><h3 id="with"></h3><div id="msgs"></div><input id="text" maxlength="500"> <button id="send">➤</button></div>
+<h3>Reyting / Рейтинг</h3><ol id="top"></ol></div></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="config.js"></script><script src="online.js"></script></body></html>
